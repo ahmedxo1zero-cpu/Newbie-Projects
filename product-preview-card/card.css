@@ -1,0 +1,83 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.card {
+    background-color: white;
+    width: 600px;
+    margin: 100px auto;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 767px) {
+    .card {
+        flex-direction: column;
+        width: 90%;
+    }
+}
+
+.card img {
+    width: 320px;
+    border-radius: 10px 0 0 10px;
+}
+@media (max-width: 767px) {
+    .card img{
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+        height: 400px;
+        margin-bottom: 15px;
+    }
+}
+.card .info {
+    padding: 0 20px;
+}
+
+.card .info .perfume {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+    color: #777;
+}
+
+.card .info h1 {
+    font-family: serif;
+    font-size: 40px;
+}
+
+.card .info p {
+    line-height: 1.7;
+    font-size: 17px;
+    color: #777;
+}
+
+.card .info .sale {
+    font-size: 30px;
+    font-weight: bold;
+    color: #388e3c;
+}
+
+.card .info .dell {
+    margin-left: 25px;
+    color: #777;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+.card .info a {
+    display: block;
+    text-decoration: none;
+    background-color: #388e3c;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 6px;
+    margin: 10px 0 20px 0;
+}

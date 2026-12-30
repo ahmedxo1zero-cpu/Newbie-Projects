@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(39, 36, 36);
+}
+
+.social {
+    background-color: black;
+    padding: 30px 20px;
+    width: 300px;
+    text-align: center;
+    margin: 100px auto;
+    border-radius: 10px;
+}
+
+.social img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.social .info h2 {
+    color: white;
+}
+
+.social .info p {
+    font-size: 14px;
+    margin-top: -10px;
+    color: #8BC34A;
+    font-weight: bold;
+}
+
+.social .info q {
+    display: block;
+    color: white;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.social .links a {
+    display: block;
+    text-decoration: none;
+    background-color: rgb(47, 46, 46);
+    font-size: 14px;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.social .links a:hover {
+     background-color: #8BC34A;
+     color: black;
+}

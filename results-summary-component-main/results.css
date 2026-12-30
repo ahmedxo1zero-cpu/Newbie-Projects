@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Hanken Grotesk", sans-serif;
+    background-color: beige;
+}
+
+.results {
+    margin-top: 100px;
+}
+
+@media (max-width: 767px) {
+    .results {
+        margin: 0;
+    }
+
+}
+
+.results .container {
+    width: 730px;
+    margin: auto;
+    border-radius: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 767px) {
+    .results .container {
+        width: 100%;
+        flex-direction: column;
+    }
+
+}
+
+.results .result {
+    flex-basis: 50%;
+    background: linear-gradient(360deg, #4705b9e0, #4605b9);
+    padding: 40px;
+    text-align: center;
+    border-radius: 40px;
+    margin-right: 15px;
+    position: relative;
+}
+
+@media (max-width: 767px) {
+    .results .result {
+        margin: -40px 0 0;
+    }
+
+}
+
+.results .result .rel {
+    color: #b6adad;
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 767px) {
+    .results .result .rel {
+        margin-top: 30px;
+    }
+
+}
+
+.results .result .number {
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    background: linear-gradient(360deg, #4705b900, #310383);
+    border-radius: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 767px) {
+    .results .result .number {
+        width: 150px;
+        height: 150px;
+    }
+
+}
+
+.results .result .number .font {
+    font-size: 70px;
+    font-weight: bold;
+    color: white;
+}
+
+@media (max-width: 767px) {
+    .results .result .number .font {
+        font-size: 60px;
+    }
+}
+
+.results .result .top {
+    position: relative;
+    top: -60px;
+    font-size: 19px;
+    color: #9b9595fc;
+}
+
+@media (max-width: 767px) {
+    .results .result .top {
+        top: -40px;
+    }
+
+}
+
+.results .result h2 {
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.results .result p {
+    color: #9b9595fc;
+    font-size: 19px;
+}
+
+@media (max-width: 767px) {
+    .results .result h2 {
+        font-size: 25px;
+        margin-top: 0;
+        margin-bottom: 5px;
+    }
+
+    .results .result p {
+        font-size: 16px;
+    }
+
+}
+
+.results .summary {
+    flex-basis: 50%;
+    padding: 20px;
+}
+
+.results .summary .sum {
+    top: -20px;
+    position: relative;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+@media (max-width: 767px) {
+    .results .summary .sum {
+        margin-top: 20px;
+        font-size: 21px;
+    }
+
+}
+
+.results .summary .info {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.results .summary .resul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.results .summary .red {
+    background-color: rgba(255, 0, 0, 10%);
+}
+
+.results .summary .red i {
+    color: #ff0000b0;
+}
+
+.results .summary .red .reaction {
+    color: #ff0000b0;
+}
+
+.results .summary .yallo {
+    background-color: rgba(255, 255, 0, 30%);
+}
+
+.results .summary .yallo i {
+    color: #ffeb3b;
+}
+
+.results .summary .yallo .memory {
+    color: #ffeb3b;
+}
+
+.results .summary .green {
+    background-color: rgba(0, 255, 0, 10%);
+}
+
+.results .summary .green i {
+    color: #4CAF50;
+}
+
+.results .summary .green .verbal {
+    color: #4CAF50;
+}
+
+.results .summary .blue {
+    background-color: rgba(0, 0, 255, 10%);
+}
+
+.results .summary .blue i {
+    color: #3f51b5;
+}
+
+.results .summary .blue .visual {
+    color: #3f51b5;
+}
+
+.results .summary .resul .grey {
+    color: gray;
+}
+
+.results .summary button {
+    width: 100%;
+    padding: 20px 15px;
+    border: none;
+    border-radius: 40px;
+    background-color: #1e1e24;
+    color: white;
+    font-size: 18px;
+    margin-top: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.results .summary button:hover {
+    background-color: #4605b9;
+}
